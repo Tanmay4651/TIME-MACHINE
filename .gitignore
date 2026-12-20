@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+
+# Node and frontend build output
+node_modules/
+dist/
+dist-ssr/
+coverage/
+
+# Databases and personal data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Backups and uploaded documents
+storage/
+storage/backups/
+storage/documents/
+*.zip
+*.bak
+*.backup
+
+# Logs and caches
+*.log
+logs/
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
