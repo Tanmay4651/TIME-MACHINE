@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react';
 import './App.css';
 
-const API = 'http://127.0.0.1:8000';
+const API = '';
 
 // ==========================================
 // DOCUMENT ARCHIVE
@@ -422,7 +422,12 @@ function BackupRestore() {
   }
 
   function exportJson(type) {
-    window.open(`${API}/api/export/${type}`, '_blank', 'noopener,noreferrer');
+    const link = document.createElement('a');
+    link.href = `${API}/api/export/${type}`;
+    link.download = `time-machine-${type}.json`;
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
   }
 
   async function restoreBackup() {
